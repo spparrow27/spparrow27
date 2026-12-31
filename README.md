@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./01.png" width="100%">
+<img src="./01.jpg" width="100%">
 </div>
 <div align="center">
 
